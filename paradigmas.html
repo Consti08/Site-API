@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programação</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        header {
+            background-color: #0078d7;
+            color: white;
+            padding: 15px ;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        h1{
+            position: static;
+            margin: 0;
+        }
+
+        nav {
+            background-color: #333;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 14px 20px;
+            display: block;
+        }
+
+        nav a:hover {
+            background-color: #575757;
+        }
+
+        main {
+            padding: 30px;
+            text-align: center;
+            font-size: 25px;
+            position: absolute;
+            top: 200px;
+            left: 430px;
+        }
+
+        .menu{
+            background-color: #0078d7;
+            justify-content: center;
+            display: flex;
+        }
+
+        .menu a{
+            color: white;
+            text-decoration: none;
+            padding: 14px 20px;
+            display: block;
+        }
+
+        .menu a:hover{
+            background-color: #575757;
+        }
+
+        footer {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            text-align: left;
+            margin-top: 40px;
+            background-color: #0078d7;
+            color: white;
+            padding: 10px;
+
+            display: flex;
+            gap: 500px;
+        }
+
+        footer img{
+           position:absolute;
+           top: 70px;
+           right: 70px;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Paradigmas</h1>
+    </header>
+    
+    <nav>
+        <a href="index.html">Menu Principal</a>
+        <a href="topico2.html">Multimedia</a>
+    </nav>
+    <div class="menu">
+    <br>
+    <a href="linguagens.html">Linguagens</a>
+    <br>
+    <a href="algoritimo.html">Algoritmo</a>
+    <br>
+    <a href="fluxograma.html">Fluxograma</a>
+    <br>
+    <a href="pseudo.html">Pseudocódigo</a>
+    <br>
+    <a href="erros.html">Teste e Controlo de Erros</a>
+    <br>
+    <a href="paradigmas.html">Paradigmas</a>
+    <br>
+    </div>
+
+    <br><br><br>
+    <main>
+        <h2>Paradigmas de Programação</h2>
+    <p>
+        Um paradigma de programação é um modelo que procura a melhor<br>
+        forma de resolver um problema usando uma determinada linguagem.<br>
+        Os paradigmas determinam as regras e princípios que orientam o<br>
+        estilo de programação e a forma de estruturar o código.<br>
+    </p>
+    <h2>Paradigma Imperativo</h2>
+    <p>
+        O paradigma imperativo foca-se em como fazer uma tarefa, seguindo passos sequenciais que modificam o estado do programa.<br><br>
+        A programação imperativa baseia-se em três conceitos:<br><br>
+        *Estados: representados pelos valores das variáveis,<br>
+        * Reconhecedores de estados: expressões que avaliam esses valores,<br>
+        * Comandos de atribuição e controle que manipulam o estado.<br><br>
+        As principais características são:<br><br>
+        *Variáveis: armazenam valores e representam o estado do programa.<br>
+        * Atribuições: modificam o valor das variáveis, estabelecendo uma ordem de execução.<br>
+        * Sequência:a ordem dos comandos influência o resultado.<br><br>
+        As linguagens de programação que adotam o paradigma imperativo são<br>
+        por exemplo: C, Java e Python.<br>
+        
+    </p>
+    <h2>Paradigma Declarativo</h2>
+    <p>
+        A programação declarativa foca-se em descrever o que um programa deve realizar, em vez de como deve ser executado.<br><br>
+        Baseia-se em três princípios fundamentais.<br><br>
+        * Imutabilidade: os dados não devem ser alterados após serem criados.<br>
+        * Transparência referencial: uma função deve sempre retornar o mesmo resultado para os mesmos argumentos.<br>
+        * Avaliação preguiçosa: as expressões só são avaliadas quando seus resultados são realmente necessários.<br><br>
+        Existem várias linguagens de programação que adotam o paradigma declarativo,<br>
+        a linguagem Prolog e a linguagem Haskell são das mais conhecidas.<br><br>
+        A linguagem Prolog baseia-se em lógica de predicados, o programador define<br>
+        factos e regras lógicas e o sistema de execução é responsável por encontrar as soluções.<br><br>
+     A linguagem Haskell baseia-se em programação funcional, com funções puras e avaliação preguiçosa.<br><br>
+        As programações declarativas têm como vantagens a redução de efeitos<br>
+        colaterais, a redução de bugs e maior legibilidade dos códigos, mas também<br>
+        têm desvantagens como a difícil adaptação dos programadores.<br><br>
+    </p>
+    <img src="WhatsApp Image 2025-11-03 at 18.16.12.jpeg" alt="(Figura 6 – Esquema paradigmas)" width="500"> <br><br>
+    <h2>Paradigma Funcional</h2>
+    <p>
+        Este paradigma é baseado em funções matemáticas puras, ou seja,<br>
+        sempre o mesmo resultado para a mesma entrada e a imutabilidade de dados.<br><br>
+        Os programas tornam-se mais confiáveis e previsíveis, reduzindo a probabilidade<br>
+        de bugs. As linguagens de programação que adotam este paradigma incluem Haskell, JavaScript e Python.<br><br>
+    </p>
+    <h2>Paradigma Lógico</h2>
+    <p>
+        O paradigma lógico é um estilo de programação declarativa que se baseia<br>
+        na lógica simbólica e na inferência para resolver problemas.<br>
+       Neste modelo, o programador define factos e regras lógicas que representam o conhecimento de um domínio específico.<br>
+        As linguagens lógicas determinam automaticamente as sequências de factos e inferências necessárias para alcançar os objetivos definidos.<br><br>
+        A linguagem mais comum é o Prolog.<br><br>
+    </p>
+    <h2>Paradigma orientado a eventos</h2>
+    <p>
+       A programação orientada a eventos é um paradigma em que a execução do código é guiada por eventos externos, como cliques,<br> 
+       teclas ou movimentos do rato, tornando a interação mais dinâmica e envolvente.<br>
+      É amplamente usada em interfaces gráficas, jogos e sistemas interativos que exigem resposta imediata do utilizador.<br><br>
+    </p>
+    <h2>Paradigma Orientado a Objetos</h2>
+    <p>
+     A Programação Orientada a Objetos (POO) é um paradigma de programação que representa o mundo real por meio de objetos, que são instâncias de classes.<br>
+
+O objeto é uma instância concreta de uma classe, ou seja, uma entidade que possui valores específicos para os atributos definidos na classe.<br> 
+
+A classe é o modelo ou estrutura que define os atributos e métodos de um tipo de objeto.<br>
+
+Este paradigma baseia-se ainda nos seguintes princípios:<br><br>
+
+*O encapsulamento consiste em proteger os dados internos de um objeto, permitindo o acesso apenas por meio de métodos específicos. <br>
+
+*A herança permite que uma classe herde propriedades e métodos de outra, promovendo a reutilização de código e facilitando a criação de hierarquias de classes. <br>
+
+*O polimorfismo possibilita que um mesmo método apresente diferentes comportamentos de acordo com o tipo do objeto que o utiliza. <br>
+
+A abstração consiste em representar apenas os aspetos essenciais de um objeto, ocultando detalhes desnecessários. <br><br>
+   <img src="WhatsApp Image 2025-11-03 at 18.16.29.jpeg" alt="(Figura 7 – Esquema POO)" width="500">
+    </p>
+    <img src="WhatsApp Image 2025-10-27 at 16.56.15.jpeg" alt="(Figura 6 – Exemplo prático em Python)" width="500">
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    </p>
+    </main>
+    <footer>
+        <p>Trabalho feito por:<br><br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Constança Quinteira, Nº 4<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Maria Pacheco, Nº 19<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nair Mamadú, Nº<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Valentina Valadares, Nº 25
+        </p>
+        
+        <div class="img">
+            <img src="CAMOES_HORIZONTAL_ASS_1CORNEG_RGB.png" alt="Logo Camões" width="200">
+        </div>
+    </footer>
+</body>
+</html>
